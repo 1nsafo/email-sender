@@ -1,0 +1,4 @@
+DROP TABLE IF EXISTS outbox;
+DROP TABLE IF EXISTS messages;
+DROP TABLE IF EXISTS recipients;
+DROP TABLE IF EXISTS campaigns;

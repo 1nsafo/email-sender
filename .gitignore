@@ -1,0 +1,7 @@
+bin/
+.env
+deployments/.env
+*.log
+.DS_Store
+.idea/
+.vscode/
