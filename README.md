@@ -4,7 +4,7 @@
 
 ## Стек
 
-- Go 1.22, chi, slog
+- Go 1.25, chi, slog
 - PostgreSQL 16, pgx/v5
 - MailHog (локальный SMTP)
 - Prometheus + Grafana
